@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subscription Test - Admin</title>
+</head>
+<body>
+
+<h2>Create Plan</h2>
+
+<label>Name:</label>
+<input type="text" id="name"><br><br>
+
+<label>Category:</label>
+<select id="category">
+  <option value="COFFEE">COFFEE</option>
+  <option value="PODS">PODS</option>
+</select><br><br>
+
+<label>Deliveries:</label>
+<input type="number" id="deliveries"><br><br>
+
+<label>Discount %:</label>
+<input type="number" id="discount"><br><br>
+
+<button onclick="createPlan()">Create Plan</button>
+
+<h3 id="planResult"></h3>
+
+<hr>
+
+<h2>All Subscriptions</h2>
+<button onclick="getSubscriptions()">Load Subscriptions</button>
+
+<pre id="subs"></pre>
+
+<script>
+const adminToken = "PASTE_ADMIN_JWT_HERE";
+
+async function createPlan() {
+  const res = await fetch("http://localhost:5000/api/subscription/plan", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer " + adminToken
+    },
+    body: JSON.stringify({
+      name: document.getElementById("name").value,
+      category_level_1: document.getElementById("category").value,
+      deliveries_count: document.getElementById("deliveries").value,
+      discount_percent: document.getElementById("discount").value
+    })
+  });
+
+  const data = await res.json();
+  document.getElementById("planResult").innerText =
+    JSON.stringify(data, null, 2);
+}
+
+async function getSubscriptions() {
+  const res = await fetch("/api/admin/subscription/subscriptions", {
+    headers: {
+      "Authorization": "Bearer " + adminToken
+    }
+  });
+
+  const data = await res.json();
+  document.getElementById("subs").innerText =
+    JSON.stringify(data, null, 2);
+}
+</script>
+
+</body>
+</html>

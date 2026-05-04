@@ -1,0 +1,87 @@
+[2026-01-11 15:09:34] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cb2f8asm147283585ad.57 - gsmtp
+[2026-01-11 15:12:08] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c48931sm143526695ad.29 - gsmtp
+[2026-01-11 16:21:26] ERROR: Unknown column 'is_verifies' in 'field list'
+[2026-01-12 12:17:17] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c4cbfe1ca23sm16240931a12.12 - gsmtp
+[2026-01-12 12:18:25] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cd2954sm20635ad.86 - gsmtp
+[2026-01-12 12:21:02] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c48c15sm162616105ad.27 - gsmtp
+[2026-01-12 12:24:11] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c48c2bsm162670975ad.26 - gsmtp
+[2026-01-12 12:26:21] ERROR: Unexpected socket close
+[2026-01-12 12:26:35] ERROR: Unexpected socket close
+[2026-01-12 12:30:06] ERROR: Unexpected socket close
+[2026-01-12 13:47:29] ERROR: otp is not defined
+[2026-01-12 15:12:45] ERROR: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-12 15:19:26] ERROR: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-12 15:22:52] ERROR: "password reset" is not a function
+[2026-01-12 15:23:17] ERROR: "password reset" is not a function
+[2026-01-12 15:25:01] ERROR: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-13 13:01:49] ERROR: Illegal arguments: number, string
+[2026-01-13 14:14:55] ERROR: Error while adding product Must supply api_key
+[2026-01-13 15:10:43] ERROR: Error in addToCart for user 1: Unknown column 'price' in 'field list'
+[2026-01-13 15:25:22] ERROR: Error in addToCart for user 1: Unknown column 'price' in 'field list'
+[2026-01-13 15:25:43] ERROR: Error in addToCart for user 1: Unknown column 'price' in 'field list'
+[2026-01-13 15:44:25] ERROR: Error in removeFromCart for user 1: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-14 13:29:26] ERROR: Error while adding product "undefined" is not valid JSON
+[2026-01-14 13:29:28] ERROR: Error while adding product "undefined" is not valid JSON
+[2026-01-14 13:32:34] ERROR: Error while adding product "undefined" is not valid JSON
+[2026-01-16 11:57:29] ERROR: Database connection failed
+[2026-01-16 12:11:42] ERROR: Add shipping address failed | userId=4 | error=Table 'learnig_auth.shipping_addresses' doesn't exist
+[2026-01-16 12:15:25] ERROR: Order creation failed for userId=4 | Invalid product
+[2026-01-16 12:26:11] ERROR: Order creation failed for userId=5 | Address not found
+[2026-01-16 12:26:34] ERROR: Order creation failed for userId=5 | Address not found
+[2026-01-19 11:07:23] ERROR: Add product error Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-19 11:10:46] ERROR: Add product error Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-19 11:15:59] ERROR: Add product error Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-19 11:21:30] ERROR: Add product error Unknown column 'is_low_stock' in 'field list'
+[2026-01-19 11:23:13] ERROR: Add product error Column 'name' cannot be null
+[2026-01-19 11:29:21] ERROR: Add product error "undefined" is not valid JSON
+[2026-01-20 13:26:16] ERROR: Order creation failed for userId=19 | Minimum ₹1000.00 required
+[2026-01-20 13:27:11] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-20 13:28:11] ERROR: Order creation failed for userId=19 | Minimum ₹1000.00 required
+[2026-01-20 13:44:41] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-20 13:53:37] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-20 15:21:08] ERROR: Error updating coupon ID 9: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-20 15:37:01] ERROR: Error updating coupon ID 7: Duplicate entry 'COFFEE5' for key 'coupon_code'
+[2026-01-20 15:52:44] ERROR: Order creation failed for userId=20 | Cart not found
+[2026-01-20 15:53:19] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-21 11:40:51] ERROR: Order creation failed for userId=19 | coupon_id is not defined
+[2026-01-21 11:46:18] ERROR: Order creation failed for userId=19 | coupon_id is not defined
+[2026-01-21 11:51:39] ERROR: Order failed userId=19 | Cart is empty
+[2026-01-21 11:53:39] ERROR: Order failed userId=19 | You have already used this coupon
+[2026-01-21 12:55:31] ERROR: Add product error Duplicate entry 'bean-098' for key 'sku'
+[2026-01-21 12:56:30] ERROR: Add product error Duplicate entry 'bean-098' for key 'sku'
+[2026-01-21 13:05:04] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:05:30] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:06:56] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:08:07] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:09:27] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:11:00] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:11:47] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:12:09] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:13:06] ERROR: Order failed userId=7 | Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-21 14:10:08] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 14:53:06] ERROR: Cannot add or update a child row: a foreign key constraint fails (`learnig_auth`.`email_otps`, CONSTRAINT `email_otps_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE)
+[2026-01-21 15:17:25] ERROR: Order failed userId=11 | Address not found
+[2026-01-23 15:22:22] ERROR: Order failed userId=19 | Cart is empty
+[2026-01-27 16:03:41] ERROR: Error creating coupon: Duplicate entry 'SAVE20' for key 'coupon_code'
+[2026-01-27 12:21:22] ERROR: Database connection failed
+[2026-01-27 12:25:07] ERROR: Database connection failed
+[2026-01-27 12:26:30] ERROR: Database connection failed
+[2026-01-27 12:27:28] ERROR: Database connection failed
+[2026-01-27 12:29:17] ERROR: Database connection failed
+[2026-01-27 12:31:37] ERROR: Database connection failed
+[2026-01-28 12:52:10] ERROR: Order failed userId=26 | Address not found
+[2026-01-28 15:20:52] ERROR: Unknown column 'user_id' in 'field list'
+[2026-01-28 15:22:44] ERROR: Unknown column 'user_id' in 'field list'
+[2026-01-28 15:28:56] ERROR: Unknown column 'user_id' in 'where clause'
+[2026-01-28 15:32:34] ERROR: Unknown column 'user_id' in 'where clause'
+[2026-01-28 15:41:46] ERROR: Unknown column 'user_id' in 'where clause'
+[2026-01-30 12:57:08] ERROR: Database connection failed
+[2026-01-30 12:57:37] ERROR: Database connection failed
+[2026-02-27 15:41:04] ERROR: Database connection failed
+[2026-03-30 14:21:54] ERROR: Database connection failed

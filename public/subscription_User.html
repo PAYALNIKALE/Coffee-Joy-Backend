@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subscription Test - User</title>
+</head>
+<body>
+
+<h2>Subscription Preview</h2>
+
+<label>Product ID:</label>
+<input type="number" id="product_id"><br><br>
+
+<label>Plan ID:</label>
+<input type="number" id="plan_id"><br><br>
+
+<label>Weight (grams):</label>
+<input type="number" id="weight_grams"><br><br>
+
+<button onclick="preview()">Preview</button>
+
+<h3 id="previewResult"></h3>
+
+<hr>
+
+<h2>Create Subscription</h2>
+
+<label>Frequency:</label>
+<select id="frequency">
+  <option value="WEEKLY">WEEKLY</option>
+  <option value="MONTHLY">MONTHLY</option>
+</select><br><br>
+
+<label>Payment Type:</label>
+<select id="payment_type">
+  <option value="PREPAID">PREPAID</option>
+  <option value="AUTOPAY">AUTOPAY</option>
+</select><br><br>
+
+<button onclick="createSubscription()">Create Subscription</button>
+
+<h3 id="createResult"></h3>
+
+<script>
+const token = "PASTE_USER_JWT_HERE";
+
+async function preview() {
+  const res = await fetch("/api/subscription/preview", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer " + token
+    },
+    body: JSON.stringify({
+      product_id: document.getElementById("product_id").value,
+      plan_id: document.getElementById("plan_id").value,
+      weight_grams: document.getElementById("weight_grams").value
+    })
+  });
+
+  const data = await res.json();
+  document.getElementById("previewResult").innerText =
+    JSON.stringify(data, null, 2);
+}
+
+async function createSubscription() {
+  const res = await fetch("/api/subscription/create", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer " + token
+    },
+    body: JSON.stringify({
+      product_id: document.getElementById("product_id").value,
+      plan_id: document.getElementById("plan_id").value,
+      weight_grams: document.getElementById("weight_grams").value,
+      frequency: document.getElementById("frequency").value,
+      payment_type: document.getElementById("payment_type").value
+    })
+  });
+
+  const data = await res.json();
+  document.getElementById("createResult").innerText =
+    JSON.stringify(data, null, 2);
+}
+</script>
+
+</body>
+</html>

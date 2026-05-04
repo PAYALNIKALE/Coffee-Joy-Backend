@@ -1,0 +1,1168 @@
+[2026-01-11 12:45:08] INFO: error in connection
+[2026-01-11 12:45:34] INFO: Database connected 
+[2026-01-11 12:45:50] INFO: Database connected 
+[2026-01-11 12:51:53] INFO: Database connected 
+[2026-01-11 12:52:01] INFO: Database connected 
+[2026-01-11 12:52:18] INFO: Database connected 
+[2026-01-11 13:08:58] INFO: Database connected 
+[2026-01-11 13:10:17] INFO: Database connected 
+[2026-01-11 13:11:08] INFO: Database connected 
+[2026-01-11 13:12:01] INFO: Database connected 
+[2026-01-11 13:31:26] INFO: Database connected 
+[2026-01-11 13:40:35] INFO: Database connected 
+[2026-01-11 13:43:17] INFO: Database connected 
+[2026-01-11 13:43:41] INFO: Database connected 
+[2026-01-11 13:44:03] INFO: Database connected 
+[2026-01-11 13:53:07] INFO: Database connected 
+[2026-01-11 13:53:54] INFO: Database connected 
+[2026-01-11 14:01:36] INFO: Database connected 
+[2026-01-11 14:02:27] INFO: Database connected 
+[2026-01-11 14:03:13] INFO: Database connected 
+[2026-01-11 14:03:27] INFO: Database connected 
+[2026-01-11 14:05:54] WARN: validation failed during registration
+[2026-01-11 14:06:20] INFO: User register succcessfully. userId=1
+[2026-01-11 15:06:23] INFO: Database connected 
+[2026-01-11 15:07:15] INFO: Database connected 
+[2026-01-11 15:07:23] INFO: Register error
+[2026-01-11 15:08:38] INFO: Database connected 
+[2026-01-11 15:08:58] INFO: Database connected 
+[2026-01-11 15:09:04] WARN: Registration attempt with existing email: chaurasiyaratnesh073@gmail.com
+[2026-01-11 15:09:34] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cb2f8asm147283585ad.57 - gsmtp
+[2026-01-11 15:11:47] WARN: Registration attempt with existing email: chaurasiyaratnesh073@gmail.com
+[2026-01-11 15:12:08] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c48931sm143526695ad.29 - gsmtp
+[2026-01-11 15:25:38] INFO: Database connected 
+[2026-01-11 15:26:23] INFO: OTP sent to chaurasiyaratnesh073@gmail.com
+[2026-01-11 15:28:10] INFO: Email verified for userId=5
+[2026-01-11 15:29:15] INFO: Database connected 
+[2026-01-11 15:48:10] INFO: Database connected 
+[2026-01-11 15:48:31] INFO: Database connected 
+[2026-01-11 15:51:36] INFO: Database connected 
+[2026-01-11 15:53:40] INFO: Database connected 
+[2026-01-11 16:19:40] INFO: Database connected 
+[2026-01-11 16:20:39] INFO: Database connected 
+[2026-01-11 16:21:26] ERROR: Unknown column 'is_verifies' in 'field list'
+[2026-01-11 16:23:19] INFO: Database connected 
+[2026-01-11 16:23:24] INFO: User logged in: chaurasiyaratnesh073@gmail.com
+[2026-01-11 16:24:09] INFO: Database connected 
+[2026-01-11 16:24:27] INFO: User logged in: chaurasiyaratnesh073@gmail.com
+[2026-01-11 16:30:05] INFO: User logged in: chaurasiyaratnesh073@gmail.com
+[2026-01-12 10:12:30] INFO: error in connection
+[2026-01-12 10:22:04] INFO: error in connection
+[2026-01-12 10:22:46] INFO: Database connected 
+[2026-01-12 10:22:57] INFO: Database connected 
+[2026-01-12 10:24:18] INFO: Database connected 
+[2026-01-12 10:24:23] INFO: Database connected 
+[2026-01-12 10:49:58] INFO: Database connected 
+[2026-01-12 10:56:54] INFO: Database connected 
+[2026-01-12 10:56:57] INFO: Database connected 
+[2026-01-12 10:57:02] INFO: Database connected 
+[2026-01-12 10:57:03] INFO: Database connected 
+[2026-01-12 11:19:34] INFO: Database connected 
+[2026-01-12 11:52:16] INFO: Database connected 
+[2026-01-12 11:54:12] INFO: Database connected 
+[2026-01-12 11:54:31] WARN: Validation failed during registration
+[2026-01-12 11:55:48] WARN: Validation failed during registration
+[2026-01-12 11:57:02] WARN: Validation failed during registration
+[2026-01-12 11:57:04] WARN: Validation failed during registration
+[2026-01-12 11:57:04] WARN: Validation failed during registration
+[2026-01-12 11:57:16] INFO: Database connected 
+[2026-01-12 11:57:28] WARN: Validation failed during registration
+[2026-01-12 11:59:22] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 12:00:50] INFO: Email verified for userId=1
+[2026-01-12 12:10:16] INFO: Database connected 
+[2026-01-12 12:10:46] WARN: Registration attempt with existing email: shwetavishwkarma04@gmail.com
+[2026-01-12 12:11:07] WARN: Registration attempt with existing email: shwetavishwakarma7750@gmail.com
+[2026-01-12 12:11:08] INFO: OTP sent to shwetavishwakarma7750@gmail.com
+[2026-01-12 12:12:34] INFO: Email verified for userId=2
+[2026-01-12 12:12:52] INFO: User logged in: shwetavishwakarma7750@gmail.com
+[2026-01-12 12:16:34] INFO: Database connected 
+[2026-01-12 12:17:17] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c4cbfe1ca23sm16240931a12.12 - gsmtp
+[2026-01-12 12:17:54] WARN: Registration attempt with existing email: ratneshchaurasiya7809@gmail.com
+[2026-01-12 12:18:25] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3cd2954sm20635ad.86 - gsmtp
+[2026-01-12 12:20:51] INFO: Database connected 
+[2026-01-12 12:21:02] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c48c15sm162616105ad.27 - gsmtp
+[2026-01-12 12:21:41] INFO: Database connected 
+[2026-01-12 12:21:55] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 12:23:40] INFO: Database connected 
+[2026-01-12 12:24:11] ERROR: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a3e3c48c2bsm162670975ad.26 - gsmtp
+[2026-01-12 12:25:44] INFO: Database connected 
+[2026-01-12 12:26:12] WARN: Registration attempt with existing email: shwetavishwkarma04@gmail.com
+[2026-01-12 12:26:21] ERROR: Unexpected socket close
+[2026-01-12 12:26:27] WARN: Registration attempt with existing email: shwetavishwkarma04@gmail.com
+[2026-01-12 12:26:35] ERROR: Unexpected socket close
+[2026-01-12 12:29:32] INFO: Database connected 
+[2026-01-12 12:30:00] WARN: Registration attempt with existing email: shwetavishwkarma04@gmail.com
+[2026-01-12 12:30:06] ERROR: Unexpected socket close
+[2026-01-12 12:36:14] INFO: Database connected 
+[2026-01-12 12:40:31] WARN: Registration attempt with existing email: shwetavishwkarma04@gmail.com
+[2026-01-12 12:40:31] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 12:41:07] INFO: Email verified for userId=11
+[2026-01-12 12:41:19] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 12:43:13] INFO: Password reset email sent to shwetavishwkarma04@gmail.com
+[2026-01-12 12:46:01] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 13:44:27] INFO: Database connected 
+[2026-01-12 13:46:33] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 13:47:09] INFO: Email verified for userId=12
+[2026-01-12 13:47:29] ERROR: otp is not defined
+[2026-01-12 13:52:48] INFO: Database connected 
+[2026-01-12 13:56:14] INFO: Database connected 
+[2026-01-12 14:07:30] INFO: Database connected 
+[2026-01-12 14:10:59] INFO: Database connected 
+[2026-01-12 14:19:10] INFO: Database connected 
+[2026-01-12 14:24:35] INFO: Database connected 
+[2026-01-12 14:28:29] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 14:28:44] INFO: Email verified for userId=13
+[2026-01-12 15:11:11] INFO: Database connected 
+[2026-01-12 15:12:31] INFO: Database connected 
+[2026-01-12 15:12:45] ERROR: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-12 15:19:07] INFO: Database connected 
+[2026-01-12 15:19:26] ERROR: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-12 15:22:44] INFO: Database connected 
+[2026-01-12 15:22:52] ERROR: "password reset" is not a function
+[2026-01-12 15:23:17] ERROR: "password reset" is not a function
+[2026-01-12 15:24:05] INFO: Database connected 
+[2026-01-12 15:25:01] ERROR: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-12 15:28:57] INFO: Database connected 
+[2026-01-12 15:53:36] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 15:53:55] INFO: Email verified for userId=14
+[2026-01-12 16:06:23] INFO: Database connected 
+[2026-01-12 16:08:06] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 16:08:21] INFO: Email verified for userId=15
+[2026-01-12 16:08:30] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 17:04:26] INFO: Database connected 
+[2026-01-12 17:04:37] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 17:11:12] INFO: Database connected 
+[2026-01-12 17:11:53] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 17:14:15] INFO: Database connected 
+[2026-01-12 17:14:27] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 17:15:13] INFO: Database connected 
+[2026-01-12 17:19:34] INFO: Database connected 
+[2026-01-12 17:20:28] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 17:20:48] INFO: Email verified for userId=16
+[2026-01-12 17:22:05] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 17:25:35] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 17:26:31] INFO: Email verified for userId=17
+[2026-01-12 17:27:06] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-12 17:30:50] INFO: Database connected 
+[2026-01-12 17:31:25] INFO: OTP sent to shwetavishwkarma04@gmail.com
+[2026-01-12 17:32:07] INFO: Email verified for userId=18
+[2026-01-12 21:24:21] INFO: Database connected 
+[2026-01-12 21:27:12] INFO: OTP sent to ratneshchaurasiya7809@gmail.com
+[2026-01-12 21:27:41] INFO: Email verified for userId=6
+[2026-01-12 21:34:38] INFO: Database connected 
+[2026-01-12 21:36:14] INFO: Database connected 
+[2026-01-12 21:37:08] INFO: Database connected 
+[2026-01-12 21:43:32] INFO: OTP sent to ratneshchaurasiya7809@gmail.com
+[2026-01-12 21:44:00] INFO: Email verified for userId=7
+[2026-01-12 21:48:48] INFO: Database connected 
+[2026-01-12 21:48:51] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-12 21:50:40] INFO: Database connected 
+[2026-01-12 21:50:45] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-12 21:52:27] INFO: Database connected 
+[2026-01-12 21:54:33] INFO: OTP sent to ozoro1239@gmail.com
+[2026-01-12 21:54:50] INFO: Email verified for userId=8
+[2026-01-12 21:55:01] INFO: User logged in: ozoro1239@gmail.com
+[2026-01-12 21:55:57] INFO: User logged in: ozoro1239@gmail.com
+[2026-01-12 22:00:53] INFO: Database connected 
+[2026-01-12 22:01:19] INFO: Database connected 
+[2026-01-12 22:04:33] INFO: Database connected 
+[2026-01-12 22:07:21] INFO: Database connected 
+[2026-01-12 22:07:33] INFO: User logged in: ozoro1239@gmail.com
+[2026-01-12 22:09:59] INFO: User logged in: ozoro1239@gmail.com
+[2026-01-12 22:12:26] INFO: Database connected 
+[2026-01-12 22:12:39] INFO: Database connected 
+[2026-01-12 22:17:53] INFO: OTP sent to ozoro1239@gmail.com
+[2026-01-12 22:18:19] INFO: Email verified for userId=9
+[2026-01-12 22:19:45] INFO: User logged in: ozoro1239@gmail.com
+[2026-01-12 22:29:36] INFO: User logged in: ozoro1239@gmail.com
+[2026-01-12 22:49:29] INFO: Database connected 
+[2026-01-13 12:56:44] INFO: error in connection
+[2026-01-13 12:57:13] INFO: Database connected 
+[2026-01-13 12:57:42] INFO: OTP sent to omkarktale1603@gmail.com
+[2026-01-13 13:00:09] INFO: Email verified for userId=1
+[2026-01-13 13:01:49] ERROR: Illegal arguments: number, string
+[2026-01-13 13:02:00] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-13 13:18:18] INFO: Database connected 
+[2026-01-13 13:18:20] INFO: Auth success
+[2026-01-13 13:52:00] INFO: Database connected 
+[2026-01-13 14:13:59] INFO: Database connected 
+[2026-01-13 14:14:55] INFO: Add product request received
+[2026-01-13 14:14:55] INFO: Uploading product images
+[2026-01-13 14:14:55] ERROR: Error while adding product Must supply api_key
+[2026-01-13 14:15:30] INFO: Database connected 
+[2026-01-13 14:16:12] INFO: Add product request received
+[2026-01-13 14:16:12] INFO: Uploading product images
+[2026-01-13 14:16:16] INFO: Product added successfully
+[2026-01-13 14:22:55] INFO: Database connected 
+[2026-01-13 15:09:37] INFO: OTP resent to shwetavishwkarma04@gmail.com
+[2026-01-13 15:11:14] INFO: Email verified for userId=19
+[2026-01-13 15:11:45] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-13 15:36:55] INFO: Database connected 
+[2026-01-13 15:37:19] INFO: Auth success
+[2026-01-13 15:37:19] INFO: Shipping address added | userId=19
+[2026-01-13 15:48:39] INFO: Auth success
+[2026-01-13 15:48:39] INFO: Fetched shipping addresses | userId=19
+[2026-01-13 15:51:43] INFO: Auth success
+[2026-01-13 15:51:43] INFO: Shipping address updated | userId=19 | addressId=1
+[2026-01-13 15:51:53] INFO: Auth success
+[2026-01-13 15:51:53] INFO: Fetched shipping addresses | userId=19
+[2026-01-13 15:52:29] INFO: Auth success
+[2026-01-13 15:52:29] INFO: Shipping address deleted | userId=19 | addressId=1
+[2026-01-13 15:52:37] INFO: Auth success
+[2026-01-13 15:52:37] INFO: Fetched shipping addresses | userId=19
+[2026-01-14 10:59:19] INFO: Database connected 
+[2026-01-14 10:59:30] INFO: Database connected 
+[2026-01-14 11:00:04] INFO: Database connected 
+[2026-01-14 12:38:58] INFO: error in connection
+[2026-01-14 12:39:52] INFO: Database connected 
+[2026-01-14 12:44:16] INFO: Database connected 
+[2026-01-14 12:47:11] INFO: Database connected 
+[2026-01-14 12:51:25] INFO: Database connected 
+[2026-01-14 12:51:33] INFO: Database connected 
+[2026-01-14 12:51:42] INFO: Database connected 
+[2026-01-14 12:51:48] INFO: Database connected 
+[2026-01-14 12:51:54] INFO: Database connected 
+[2026-01-14 12:52:03] INFO: Database connected 
+[2026-01-14 12:52:57] INFO: Database connected 
+[2026-01-14 12:54:37] INFO: Database connected 
+[2026-01-14 12:54:43] INFO: Database connected 
+[2026-01-14 13:04:26] INFO: Database connected 
+[2026-01-14 13:04:44] INFO: Database connected 
+[2026-01-14 13:13:38] INFO: OTP sent to ratneshchaurasiya7809@gmail.com
+[2026-01-14 13:14:42] INFO: Email verified for userId=1
+[2026-01-14 13:15:06] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-14 13:20:21] WARN: Seller auth failed: No token provided
+[2026-01-14 13:23:45] INFO: OTP sent to ratneshchaurasiya7809@gmail.com
+[2026-01-14 13:24:07] INFO: Email verified for userId=2
+[2026-01-14 13:24:10] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-14 13:25:48] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-14 13:25:53] WARN: Seller auth failed: No token provided
+[2026-01-14 13:29:15] INFO: Database connected 
+[2026-01-14 13:29:26] INFO: Seller auth success
+[2026-01-14 13:29:26] INFO: Add product request received
+[2026-01-14 13:29:26] ERROR: Error while adding product "undefined" is not valid JSON
+[2026-01-14 13:29:28] INFO: Seller auth success
+[2026-01-14 13:29:28] INFO: Add product request received
+[2026-01-14 13:29:28] ERROR: Error while adding product "undefined" is not valid JSON
+[2026-01-14 13:32:30] INFO: Database connected 
+[2026-01-14 13:32:34] INFO: Seller auth success
+[2026-01-14 13:32:34] INFO: Add product request received
+[2026-01-14 13:32:34] ERROR: Error while adding product "undefined" is not valid JSON
+[2026-01-14 13:33:03] INFO: Database connected 
+[2026-01-14 13:33:51] WARN: Seller auth failed: No token provided
+[2026-01-14 13:34:59] WARN: Seller auth failed: No token provided
+[2026-01-14 13:35:01] WARN: Seller auth failed: No token provided
+[2026-01-14 13:35:21] WARN: Seller auth failed: No token provided
+[2026-01-14 13:35:38] WARN: Seller auth failed: No token provided
+[2026-01-14 13:38:36] INFO: API is running....
+[2026-01-14 13:40:24] WARN: Seller auth failed: No token provided
+[2026-01-14 13:41:33] WARN: Seller auth failed: No token provided
+[2026-01-14 13:41:53] WARN: Seller auth failed: No token provided
+[2026-01-14 13:44:49] INFO: Database connected 
+[2026-01-14 13:45:24] WARN: Seller auth failed: No token provided
+[2026-01-14 13:46:01] WARN: Seller auth failed: No token provided
+[2026-01-14 13:46:04] WARN: Seller auth failed: No token provided
+[2026-01-14 13:46:06] WARN: Seller auth failed: No token provided
+[2026-01-14 13:48:31] INFO: Database connected
+[2026-01-14 13:50:05] INFO: Database connected
+[2026-01-14 13:51:06] INFO: Seller auth success
+[2026-01-14 13:51:06] INFO: Add product request received
+[2026-01-14 13:51:06] INFO: Uploading product images
+[2026-01-14 13:51:09] INFO: Product added successfully
+[2026-01-14 14:11:03] INFO: Seller auth success
+[2026-01-14 14:11:03] INFO: Delete product request
+[2026-01-14 14:11:03] INFO: Product deleted successfully
+[2026-01-14 14:13:53] INFO: Database connected
+[2026-01-14 14:17:13] INFO: Database connected
+[2026-01-14 14:17:25] INFO: Database connected
+[2026-01-14 14:18:06] INFO: OTP sent to omkaratale1603@gmail.com
+[2026-01-14 14:18:55] INFO: OTP sent to omkaraktale1603@gmail.com
+[2026-01-14 14:19:35] INFO: OTP sent to omkarktale1603@gmail.com
+[2026-01-14 14:19:47] INFO: Email verified for userId=5
+[2026-01-14 14:20:07] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-15 17:35:49] INFO: Database connected
+[2026-01-15 17:36:50] INFO: Database connected
+[2026-01-15 17:37:21] INFO: Auth success
+[2026-01-15 17:37:21] INFO: Create order request by userId=1
+[2026-01-15 17:37:21] INFO: Direct order flow for userId=1
+[2026-01-15 17:37:21] INFO: Order total calculated: ₹910
+[2026-01-15 17:37:21] INFO: Order created successfully orderId=2
+[2026-01-15 17:37:21] INFO: Order items saved for orderId=2
+[2026-01-15 17:37:21] INFO: Order address snapshot saved orderId=2
+[2026-01-15 17:37:37] INFO: Auth success
+[2026-01-15 17:37:37] INFO: Fetch orderId=1 for userId=1
+[2026-01-15 17:37:43] INFO: Auth success
+[2026-01-15 17:37:43] INFO: Fetch orderId=2 for userId=1
+[2026-01-15 17:38:28] INFO: Auth success
+[2026-01-15 17:38:28] INFO: Fetch my orders userId=1
+[2026-01-16 11:15:53] INFO: Database connected
+[2026-01-16 11:17:51] INFO: OTP sent to nothing42@gmail.com
+[2026-01-16 11:19:05] INFO: OTP sent to nothing42and@gmail.com
+[2026-01-16 11:19:22] INFO: Email verified for userId=3
+[2026-01-16 11:20:16] INFO: User logged in: nothing42and@gmail.com
+[2026-01-16 11:22:23] WARN: Seller auth failed: No token provided
+[2026-01-16 11:23:24] WARN: Seller auth failed: No token provided
+[2026-01-16 11:24:22] WARN: Seller auth failed: Not a seller
+[2026-01-16 11:57:29] ERROR: Database connection failed
+[2026-01-16 11:59:26] INFO: Database connected
+[2026-01-16 12:02:54] INFO: OTP sent to omkarktale1603@gmail.com
+[2026-01-16 12:03:14] INFO: Email verified for userId=4
+[2026-01-16 12:03:52] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 12:04:08] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 12:04:40] INFO: Auth success
+[2026-01-16 12:04:40] INFO: Cart created for user 4
+[2026-01-16 12:04:40] INFO: Added product 1 to cart 2 for user 4
+[2026-01-16 12:07:58] INFO: Auth success
+[2026-01-16 12:07:58] INFO: Admin requested all orders
+[2026-01-16 12:09:31] INFO: Auth success
+[2026-01-16 12:09:31] INFO: Admin requested all orders
+[2026-01-16 12:11:29] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 12:11:42] INFO: Auth success
+[2026-01-16 12:11:42] ERROR: Add shipping address failed | userId=4 | error=Table 'learnig_auth.shipping_addresses' doesn't exist
+[2026-01-16 12:13:07] INFO: Auth success
+[2026-01-16 12:13:07] INFO: Shipping address added | userId=4
+[2026-01-16 12:13:58] INFO: Auth success
+[2026-01-16 12:13:58] INFO: Fetched shipping addresses | userId=4
+[2026-01-16 12:14:48] INFO: Auth success
+[2026-01-16 12:14:48] INFO: Shipping address updated | userId=4 | addressId=1
+[2026-01-16 12:14:53] INFO: Auth success
+[2026-01-16 12:14:53] INFO: Fetched shipping addresses | userId=4
+[2026-01-16 12:15:05] INFO: Auth success
+[2026-01-16 12:15:05] INFO: Admin requested all orders
+[2026-01-16 12:15:11] INFO: Auth success
+[2026-01-16 12:15:11] INFO: Admin requested all orders
+[2026-01-16 12:15:25] INFO: Auth success
+[2026-01-16 12:15:25] INFO: Create order request by userId=4
+[2026-01-16 12:15:25] INFO: Direct order flow for userId=4
+[2026-01-16 12:15:25] WARN: Invalid productId=3
+[2026-01-16 12:15:25] ERROR: Order creation failed for userId=4 | Invalid product
+[2026-01-16 12:15:51] INFO: Auth success
+[2026-01-16 12:15:51] INFO: Create order request by userId=4
+[2026-01-16 12:15:51] INFO: Direct order flow for userId=4
+[2026-01-16 12:15:51] INFO: Order total calculated: ₹428
+[2026-01-16 12:15:51] INFO: Order created successfully orderId=1
+[2026-01-16 12:15:51] INFO: Order items saved for orderId=1
+[2026-01-16 12:15:51] INFO: Order address snapshot saved orderId=1
+[2026-01-16 12:16:39] INFO: Database connected
+[2026-01-16 12:16:44] INFO: Auth success
+[2026-01-16 12:16:44] INFO: Create order request by userId=4
+[2026-01-16 12:16:44] INFO: Direct order flow for userId=4
+[2026-01-16 12:16:44] INFO: Order total calculated: ₹428
+[2026-01-16 12:16:44] INFO: Order created successfully orderId=2
+[2026-01-16 12:16:44] INFO: Order items saved for orderId=2
+[2026-01-16 12:16:44] INFO: Order address snapshot saved orderId=2
+[2026-01-16 12:17:09] INFO: Auth success
+[2026-01-16 12:17:09] INFO: Fetch my orders userId=4
+[2026-01-16 12:19:24] INFO: Database connected
+[2026-01-16 12:19:39] INFO: Auth success
+[2026-01-16 12:19:39] INFO: Fetch orderId=1 for userId=4
+[2026-01-16 12:19:53] INFO: Auth success
+[2026-01-16 12:19:53] INFO: Fetch orderId=get-all-orders for userId=4
+[2026-01-16 12:19:53] WARN: Order not found orderId=get-all-orders userId=4
+[2026-01-16 12:20:42] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 12:20:58] INFO: Auth success
+[2026-01-16 12:20:58] INFO: Fetch orderId=get-all-orders for userId=4
+[2026-01-16 12:20:58] WARN: Order not found orderId=get-all-orders userId=4
+[2026-01-16 12:21:20] INFO: Auth success
+[2026-01-16 12:21:20] INFO: Fetch orderId=get-all-orders for userId=4
+[2026-01-16 12:21:20] WARN: Order not found orderId=get-all-orders userId=4
+[2026-01-16 12:22:10] INFO: Auth success
+[2026-01-16 12:22:10] INFO: Fetch orderId=get-all-orders for userId=4
+[2026-01-16 12:22:10] WARN: Order not found orderId=get-all-orders userId=4
+[2026-01-16 12:23:04] INFO: OTP sent to ratneshchaurasiya7809@gmail.com
+[2026-01-16 12:23:29] INFO: Email verified for userId=5
+[2026-01-16 12:23:57] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-16 12:24:08] INFO: Auth success
+[2026-01-16 12:24:08] INFO: Fetched shipping addresses | userId=5
+[2026-01-16 12:24:28] INFO: Auth success
+[2026-01-16 12:24:28] INFO: Fetched shipping addresses | userId=5
+[2026-01-16 12:24:45] INFO: Auth success
+[2026-01-16 12:24:45] INFO: Shipping address added | userId=5
+[2026-01-16 12:25:14] INFO: Auth success
+[2026-01-16 12:25:14] INFO: Cart created for user 5
+[2026-01-16 12:25:14] INFO: Added product 1 to cart 3 for user 5
+[2026-01-16 12:26:11] INFO: Auth success
+[2026-01-16 12:26:11] INFO: Create order request by userId=5
+[2026-01-16 12:26:11] INFO: Direct order flow for userId=5
+[2026-01-16 12:26:11] WARN: Invalid addressId=1 for userId=5
+[2026-01-16 12:26:11] ERROR: Order creation failed for userId=5 | Address not found
+[2026-01-16 12:26:34] INFO: Auth success
+[2026-01-16 12:26:34] INFO: Create order request by userId=5
+[2026-01-16 12:26:34] INFO: Direct order flow for userId=5
+[2026-01-16 12:26:34] WARN: Invalid addressId=1 for userId=5
+[2026-01-16 12:26:34] ERROR: Order creation failed for userId=5 | Address not found
+[2026-01-16 12:27:03] INFO: Database connected
+[2026-01-16 12:27:25] INFO: Auth success
+[2026-01-16 12:27:25] INFO: Create order request by userId=5
+[2026-01-16 12:27:25] INFO: Direct order flow for userId=5
+[2026-01-16 12:27:25] INFO: Order total calculated: ₹428
+[2026-01-16 12:27:25] INFO: Order created successfully orderId=3
+[2026-01-16 12:27:25] INFO: Order items saved for orderId=3
+[2026-01-16 12:27:25] INFO: Order address snapshot saved orderId=3
+[2026-01-16 12:28:14] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 12:28:50] INFO: Auth success
+[2026-01-16 12:28:50] INFO: Fetch orderId=get-all-orders for userId=4
+[2026-01-16 12:28:50] WARN: Order not found orderId=get-all-orders userId=4
+[2026-01-16 12:29:05] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 12:29:35] INFO: Auth success
+[2026-01-16 12:29:35] INFO: Fetch orderId=get-all-orders for userId=4
+[2026-01-16 12:29:35] WARN: Order not found orderId=get-all-orders userId=4
+[2026-01-16 12:44:56] INFO: Database connected
+[2026-01-16 12:48:42] WARN: Registration attempt with existing email: omkarktale1603@gmail.com
+[2026-01-16 12:48:56] INFO: OTP sent to omkarktale1603@gmail.com
+[2026-01-16 12:49:49] INFO: Email verified for userId=6
+[2026-01-16 12:51:23] INFO: OTP sent to omkarktale1603@gmail.com
+[2026-01-16 12:51:36] INFO: Email verified for userId=7
+[2026-01-16 12:52:16] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 12:53:43] INFO: Auth success
+[2026-01-16 12:53:43] ERROR: Error in addToCart for user 7: Cannot destructure property 'product_id' of 'req.body' as it is undefined.
+[2026-01-16 12:53:54] INFO: Auth success
+[2026-01-16 12:53:54] ERROR: Error in addToCart for user 7: Cannot destructure property 'product_id' of 'req.body' as it is undefined.
+[2026-01-16 12:54:37] INFO: Database connected
+[2026-01-16 12:54:59] WARN: Seller auth failed: No token provided
+[2026-01-16 12:55:45] WARN: Seller auth failed: No token provided
+[2026-01-16 12:58:04] WARN: Validation failed during registration
+[2026-01-16 12:58:50] ERROR: connect ENETUNREACH 2404:6800:4003:c1a::6d:587
+[2026-01-16 12:58:58] INFO: Database connected
+[2026-01-16 12:59:01] WARN: Registration attempt with existing email: ratneshchaurasiya7809@gmail.com
+[2026-01-16 12:59:15] INFO: OTP sent to ratneshchaurasiya7809@gmail.com
+[2026-01-16 13:00:56] INFO: Email verified for userId=9
+[2026-01-16 13:01:57] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-16 13:02:29] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-16 13:03:35] INFO: Seller auth success
+[2026-01-16 13:03:35] INFO: Add product request received
+[2026-01-16 13:03:35] INFO: Uploading product images
+[2026-01-16 13:03:40] INFO: Product added successfully
+[2026-01-16 13:04:51] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 13:05:01] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 13:05:13] INFO: Auth success
+[2026-01-16 13:05:13] ERROR: Error in addToCart for user 7: Cannot destructure property 'product_id' of 'req.body' as it is undefined.
+[2026-01-16 13:05:20] INFO: Auth success
+[2026-01-16 13:05:20] WARN: Add to cart failed: Product 1 not found for user 7
+[2026-01-16 13:05:29] INFO: Auth success
+[2026-01-16 13:05:29] INFO: Cart created for user 7
+[2026-01-16 13:05:29] INFO: Added product 2 to cart 1 for user 7
+[2026-01-16 13:07:59] INFO: Auth success
+[2026-01-16 13:07:59] INFO: Shipping address added | userId=7
+[2026-01-16 13:09:22] INFO: Auth success
+[2026-01-16 13:10:10] INFO: Auth success
+[2026-01-16 13:12:30] INFO: Auth success
+[2026-01-16 13:12:36] INFO: Auth success
+[2026-01-16 13:12:36] INFO: Create order request by userId=7
+[2026-01-16 13:12:36] INFO: Direct order flow for userId=7
+[2026-01-16 13:12:36] INFO: Order total calculated: ₹64
+[2026-01-16 13:12:36] INFO: Order created successfully orderId=1
+[2026-01-16 13:12:36] INFO: Order items saved for orderId=1
+[2026-01-16 13:12:36] INFO: Order address snapshot saved orderId=1
+[2026-01-16 13:13:41] INFO: Auth success
+[2026-01-16 13:13:41] INFO: Fetch my orders userId=7
+[2026-01-16 13:15:21] INFO: Auth success
+[2026-01-16 13:15:21] INFO: Fetch orderId=1 for userId=7
+[2026-01-16 13:17:09] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-16 13:17:46] INFO: Auth success
+[2026-01-16 13:17:46] INFO: Fetch orderId=get-all-orders for userId=9
+[2026-01-16 13:17:46] WARN: Order not found orderId=get-all-orders userId=9
+[2026-01-16 13:17:48] INFO: Auth success
+[2026-01-16 13:17:48] INFO: Fetch orderId=get-all-orders for userId=9
+[2026-01-16 13:17:48] WARN: Order not found orderId=get-all-orders userId=9
+[2026-01-16 13:17:50] INFO: Auth success
+[2026-01-16 13:17:50] INFO: Fetch orderId=get-all-orders for userId=9
+[2026-01-16 13:17:50] WARN: Order not found orderId=get-all-orders userId=9
+[2026-01-16 13:18:30] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 13:18:48] INFO: Auth success
+[2026-01-16 13:18:48] INFO: Fetch orderId=get-all-orders for userId=7
+[2026-01-16 13:18:48] WARN: Order not found orderId=get-all-orders userId=7
+[2026-01-16 13:19:11] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-16 13:19:18] INFO: Auth success
+[2026-01-16 13:19:18] INFO: Fetch orderId=get-all-orders for userId=9
+[2026-01-16 13:19:18] WARN: Order not found orderId=get-all-orders userId=9
+[2026-01-16 13:21:47] INFO: Database connected
+[2026-01-16 13:21:50] INFO: Seller auth success
+[2026-01-16 13:21:50] INFO: Admin requested all orders
+[2026-01-16 13:24:08] INFO: Database connected
+[2026-01-16 13:24:20] INFO: Auth success
+[2026-01-16 13:24:20] INFO: Fetch orderId=1 for userId=9
+[2026-01-16 13:24:20] WARN: Order not found orderId=1 userId=9
+[2026-01-16 13:24:31] INFO: Database connected
+[2026-01-16 13:24:35] INFO: Auth success
+[2026-01-16 13:24:35] INFO: Fetch orderId=1 for userId=9
+[2026-01-16 13:24:35] WARN: Order not found orderId=1 userId=9
+[2026-01-16 13:24:43] INFO: Seller auth success
+[2026-01-16 13:24:43] INFO: Admin requested all orders
+[2026-01-16 13:26:24] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-16 13:26:30] INFO: Auth success
+[2026-01-16 13:26:30] INFO: Fetch orderId=1 for userId=7
+[2026-01-16 13:27:11] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-16 13:27:17] INFO: Seller auth success
+[2026-01-16 13:27:17] INFO: Admin requested all orders
+[2026-01-20 11:56:17] INFO: Database connected
+[2026-01-20 11:56:58] INFO: OTP sent to shwetavishwkarma33@gmail.com
+[2026-01-20 11:58:35] INFO: Email verified for userId=20
+[2026-01-20 11:59:09] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-20 12:02:25] INFO: Database connected
+[2026-01-20 12:03:36] WARN: Seller auth failed: Not a seller
+[2026-01-20 12:03:58] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-20 12:04:12] INFO: Seller auth success
+[2026-01-20 12:08:32] INFO: Auth success
+[2026-01-20 12:08:32] INFO: Cart created for user 20
+[2026-01-20 12:08:32] INFO: Added product 1 to cart 1 for user 20
+[2026-01-20 12:09:37] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-20 12:09:45] INFO: Auth success
+[2026-01-20 12:09:45] INFO: Cart created for user 19
+[2026-01-20 12:09:45] INFO: Added product 1 to cart 2 for user 19
+[2026-01-20 12:10:01] INFO: Auth success
+[2026-01-20 12:10:01] INFO: Added product 2 to cart 2 for user 19
+[2026-01-20 12:11:28] INFO: Auth success
+[2026-01-20 12:15:38] INFO: Auth success
+[2026-01-20 12:16:47] INFO: Auth success
+[2026-01-20 12:16:47] INFO: Cart created for user 19
+[2026-01-20 12:16:47] INFO: Added product 2 to cart 3 for user 19
+[2026-01-20 12:16:56] INFO: Auth success
+[2026-01-20 12:16:56] INFO: Added product 1 to cart 3 for user 19
+[2026-01-20 12:17:24] INFO: Auth success
+[2026-01-20 12:17:38] INFO: Auth success
+[2026-01-20 12:17:50] WARN: Seller auth failed: Not a seller
+[2026-01-20 12:18:44] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-20 12:18:51] INFO: Seller auth success
+[2026-01-20 12:19:06] INFO: Seller auth success
+[2026-01-20 12:19:14] INFO: Seller auth success
+[2026-01-20 12:19:20] INFO: Seller auth success
+[2026-01-20 12:19:32] INFO: Seller auth success
+[2026-01-20 12:20:44] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-20 12:20:57] INFO: Auth success
+[2026-01-20 13:08:04] INFO: Auth success
+[2026-01-20 13:08:15] INFO: Database connected
+[2026-01-20 13:08:22] INFO: Auth success
+[2026-01-20 13:09:40] INFO: Database connected
+[2026-01-20 13:09:50] INFO: Auth success
+[2026-01-20 13:13:15] INFO: Database connected
+[2026-01-20 13:13:19] INFO: Auth success
+[2026-01-20 13:13:25] INFO: Auth success
+[2026-01-20 13:15:51] INFO: Auth success
+[2026-01-20 13:18:47] INFO: Database connected
+[2026-01-20 13:18:53] INFO: Auth success
+[2026-01-20 13:24:55] INFO: Auth success
+[2026-01-20 13:24:55] INFO: Create order request by userId=19
+[2026-01-20 13:24:55] INFO: Direct order flow for userId=19
+[2026-01-20 13:24:55] INFO: Order total calculated: ₹4400
+[2026-01-20 13:24:55] INFO: Order created successfully orderId=5
+[2026-01-20 13:24:55] INFO: Order items saved for orderId=5
+[2026-01-20 13:24:55] INFO: Order address snapshot saved orderId=5
+[2026-01-20 13:26:16] INFO: Auth success
+[2026-01-20 13:26:16] INFO: Create order request by userId=19
+[2026-01-20 13:26:16] INFO: Direct order flow for userId=19
+[2026-01-20 13:26:16] INFO: Order total calculated: ₹400
+[2026-01-20 13:26:16] ERROR: Order creation failed for userId=19 | Minimum ₹1000.00 required
+[2026-01-20 13:26:28] INFO: Auth success
+[2026-01-20 13:26:28] INFO: Create order request by userId=19
+[2026-01-20 13:26:28] INFO: Direct order flow for userId=19
+[2026-01-20 13:26:28] INFO: Order total calculated: ₹1000
+[2026-01-20 13:26:28] INFO: Order created successfully orderId=6
+[2026-01-20 13:26:28] INFO: Order items saved for orderId=6
+[2026-01-20 13:26:28] INFO: Order address snapshot saved orderId=6
+[2026-01-20 13:26:56] INFO: Auth success
+[2026-01-20 13:26:56] INFO: Create order request by userId=19
+[2026-01-20 13:26:56] INFO: Cart order flow for userId=19
+[2026-01-20 13:26:56] INFO: Order total calculated: ₹12400
+[2026-01-20 13:26:56] INFO: Order created successfully orderId=7
+[2026-01-20 13:26:56] INFO: Order items saved for orderId=7
+[2026-01-20 13:26:56] INFO: Order address snapshot saved orderId=7
+[2026-01-20 13:26:56] INFO: Cart cleared for userId=19
+[2026-01-20 13:27:11] INFO: Auth success
+[2026-01-20 13:27:11] INFO: Create order request by userId=19
+[2026-01-20 13:27:11] INFO: Cart order flow for userId=19
+[2026-01-20 13:27:11] WARN: Cart empty for userId=19
+[2026-01-20 13:27:11] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-20 13:27:49] INFO: Auth success
+[2026-01-20 13:27:49] INFO: Added product 1 to cart 3 for user 19
+[2026-01-20 13:28:11] INFO: Auth success
+[2026-01-20 13:28:11] INFO: Create order request by userId=19
+[2026-01-20 13:28:11] INFO: Cart order flow for userId=19
+[2026-01-20 13:28:11] INFO: Order total calculated: ₹400
+[2026-01-20 13:28:11] ERROR: Order creation failed for userId=19 | Minimum ₹1000.00 required
+[2026-01-20 13:28:20] INFO: Auth success
+[2026-01-20 13:28:20] INFO: Added product 2 to cart 3 for user 19
+[2026-01-20 13:28:26] INFO: Auth success
+[2026-01-20 13:28:26] INFO: Create order request by userId=19
+[2026-01-20 13:28:26] INFO: Cart order flow for userId=19
+[2026-01-20 13:28:26] INFO: Order total calculated: ₹8400
+[2026-01-20 13:28:26] INFO: Order created successfully orderId=8
+[2026-01-20 13:28:26] INFO: Order items saved for orderId=8
+[2026-01-20 13:28:26] INFO: Order address snapshot saved orderId=8
+[2026-01-20 13:28:26] INFO: Cart cleared for userId=19
+[2026-01-20 13:44:37] INFO: Database connected
+[2026-01-20 13:44:41] INFO: Auth success
+[2026-01-20 13:44:41] INFO: Create order request by userId=19
+[2026-01-20 13:44:41] INFO: Cart order flow for userId=19
+[2026-01-20 13:44:41] WARN: Cart empty for userId=19
+[2026-01-20 13:44:41] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-20 13:44:53] INFO: Auth success
+[2026-01-20 13:44:53] INFO: Added product 1 to cart 3 for user 19
+[2026-01-20 13:44:58] INFO: Auth success
+[2026-01-20 13:44:58] INFO: Added product 2 to cart 3 for user 19
+[2026-01-20 13:45:03] INFO: Auth success
+[2026-01-20 13:45:03] INFO: Create order request by userId=19
+[2026-01-20 13:45:03] INFO: Cart order flow for userId=19
+[2026-01-20 13:45:03] INFO: Order total calculated: ₹12600
+[2026-01-20 13:45:03] INFO: Order created successfully orderId=9
+[2026-01-20 13:45:03] INFO: Order items saved for orderId=9
+[2026-01-20 13:45:03] INFO: Order address snapshot saved orderId=9
+[2026-01-20 13:45:03] INFO: Cart cleared for userId=19
+[2026-01-20 13:53:37] INFO: Auth success
+[2026-01-20 13:53:37] INFO: Create order request by userId=19
+[2026-01-20 13:53:37] INFO: Cart order flow for userId=19
+[2026-01-20 13:53:37] WARN: Cart empty for userId=19
+[2026-01-20 13:53:37] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-20 13:55:47] INFO: Auth success
+[2026-01-20 13:55:47] INFO: Create order request by userId=19
+[2026-01-20 13:55:47] INFO: Direct order flow for userId=19
+[2026-01-20 13:55:47] INFO: Order total calculated: ₹12600
+[2026-01-20 13:55:47] INFO: Order created successfully orderId=10
+[2026-01-20 13:55:47] INFO: Order items saved for orderId=10
+[2026-01-20 13:55:47] INFO: Order address snapshot saved orderId=10
+[2026-01-20 14:04:27] INFO: Database connected
+[2026-01-20 15:09:57] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-20 15:10:30] INFO: Seller auth success
+[2026-01-20 15:10:30] INFO: Coupon created: GIFT500 | Type: GIFT | Discount: 500
+[2026-01-20 15:13:35] INFO: Seller auth success
+[2026-01-20 15:13:35] INFO: Coupon created: DIWALI2026 | Type: DISCOUNT | Discount: 500
+[2026-01-20 15:17:11] INFO: Seller auth success
+[2026-01-20 15:17:11] INFO: Coupon created: COFFEE20 | Type: DISCOUNT | Discount: 20
+[2026-01-20 15:21:03] INFO: Database connected
+[2026-01-20 15:21:08] INFO: Seller auth success
+[2026-01-20 15:21:08] ERROR: Error updating coupon ID 9: Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-20 15:25:54] INFO: Database connected
+[2026-01-20 15:26:00] INFO: Seller auth success
+[2026-01-20 15:26:00] INFO: Coupon ID 9 updated: undefined
+[2026-01-20 15:28:13] INFO: Seller auth success
+[2026-01-20 15:28:13] INFO: Coupon ID 9 updated: COFFEE25
+[2026-01-20 15:30:22] INFO: Database connected
+[2026-01-20 15:30:26] INFO: Seller auth success
+[2026-01-20 15:30:51] INFO: Seller auth success
+[2026-01-20 15:31:11] INFO: Seller auth success
+[2026-01-20 15:35:24] INFO: Database connected
+[2026-01-20 15:36:50] INFO: Database connected
+[2026-01-20 15:37:01] INFO: Seller auth success
+[2026-01-20 15:37:01] ERROR: Error updating coupon ID 7: Duplicate entry 'COFFEE5' for key 'coupon_code'
+[2026-01-20 15:37:20] INFO: Seller auth success
+[2026-01-20 15:38:29] INFO: Seller auth success
+[2026-01-20 15:46:51] INFO: Seller auth success
+[2026-01-20 15:46:51] INFO: Coupon created: COFFEE10 | Type: DISCOUNT | Discount: 10
+[2026-01-20 15:47:11] INFO: Seller auth success
+[2026-01-20 15:47:11] INFO: Coupon created: LATTE20 | Type: DISCOUNT | Discount: 20
+[2026-01-20 15:47:30] INFO: Seller auth success
+[2026-01-20 15:47:30] INFO: Coupon created: GIFT50 | Type: GIFT | Discount: 50
+[2026-01-20 15:49:00] INFO: Seller auth success
+[2026-01-20 15:49:00] INFO: Admin fetched all coupons
+[2026-01-20 15:50:07] INFO: Seller auth success
+[2026-01-20 15:50:07] INFO: Admin fetched coupon ID 10
+[2026-01-20 15:51:10] INFO: Seller auth success
+[2026-01-20 15:51:53] INFO: Seller auth success
+[2026-01-20 15:51:53] INFO: Coupon ID 12 deleted
+[2026-01-20 15:52:44] INFO: Auth success
+[2026-01-20 15:52:44] INFO: Create order request by userId=20
+[2026-01-20 15:52:44] INFO: Cart order flow for userId=20
+[2026-01-20 15:52:44] WARN: Cart not found for userId=20
+[2026-01-20 15:52:44] ERROR: Order creation failed for userId=20 | Cart not found
+[2026-01-20 15:53:12] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-20 15:53:19] INFO: Auth success
+[2026-01-20 15:53:19] INFO: Create order request by userId=19
+[2026-01-20 15:53:19] INFO: Cart order flow for userId=19
+[2026-01-20 15:53:19] WARN: Cart empty for userId=19
+[2026-01-20 15:53:19] ERROR: Order creation failed for userId=19 | Cart is empty
+[2026-01-20 15:53:42] INFO: Auth success
+[2026-01-20 15:53:42] INFO: Create order request by userId=19
+[2026-01-20 15:53:42] INFO: Direct order flow for userId=19
+[2026-01-20 15:53:42] INFO: Order total calculated: ₹12600
+[2026-01-20 15:53:42] INFO: Order created successfully orderId=11
+[2026-01-20 15:53:42] INFO: Order items saved for orderId=11
+[2026-01-20 15:53:42] INFO: Order address snapshot saved orderId=11
+[2026-01-20 15:54:39] INFO: Auth success
+[2026-01-20 15:54:39] INFO: Fetch my orders userId=19
+[2026-01-21 11:34:45] INFO: Database connected
+[2026-01-21 11:35:13] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-21 11:37:05] INFO: Seller auth success
+[2026-01-21 11:37:05] INFO: Coupon created: SAVE20 | Type: DISCOUNT | Discount: 20
+[2026-01-21 11:38:05] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-21 11:38:25] INFO: Auth success
+[2026-01-21 11:38:25] INFO: Added product 2 to cart 3 for user 19
+[2026-01-21 11:38:32] INFO: Auth success
+[2026-01-21 11:38:32] INFO: Added product 1 to cart 3 for user 19
+[2026-01-21 11:38:57] INFO: Auth success
+[2026-01-21 11:38:57] INFO: User 19 is applying coupon: SAVE20
+[2026-01-21 11:38:57] INFO: User 19 cart amount: ₹12400
+[2026-01-21 11:38:57] INFO: Coupon SAVE20 applied for user 19 | Discount: ₹300.00 | Final: ₹12100
+[2026-01-21 11:39:06] INFO: Auth success
+[2026-01-21 11:39:06] INFO: User 19 is applying coupon: SAVE20
+[2026-01-21 11:39:06] INFO: User 19 cart amount: ₹12400
+[2026-01-21 11:39:06] INFO: Coupon SAVE20 applied for user 19 | Discount: ₹300.00 | Final: ₹12100
+[2026-01-21 11:40:51] INFO: Auth success
+[2026-01-21 11:40:51] INFO: Create order request by userId=19
+[2026-01-21 11:40:51] INFO: Cart order flow for userId=19
+[2026-01-21 11:40:51] INFO: Order total calculated: ₹12400
+[2026-01-21 11:40:51] INFO: Order created successfully orderId=12
+[2026-01-21 11:40:51] INFO: Order items saved for orderId=12
+[2026-01-21 11:40:51] INFO: Order address snapshot saved orderId=12
+[2026-01-21 11:40:51] INFO: Cart cleared for userId=19
+[2026-01-21 11:40:51] ERROR: Order creation failed for userId=19 | coupon_id is not defined
+[2026-01-21 11:46:15] INFO: Database connected
+[2026-01-21 11:46:18] INFO: Auth success
+[2026-01-21 11:46:18] INFO: Create order request by userId=19
+[2026-01-21 11:46:18] INFO: Cart order flow for userId=19
+[2026-01-21 11:46:18] INFO: Order total calculated: ₹12400
+[2026-01-21 11:46:18] INFO: Order created successfully orderId=13
+[2026-01-21 11:46:18] INFO: Order items saved for orderId=13
+[2026-01-21 11:46:18] INFO: Order address snapshot saved orderId=13
+[2026-01-21 11:46:18] INFO: Cart cleared for userId=19
+[2026-01-21 11:46:18] ERROR: Order creation failed for userId=19 | coupon_id is not defined
+[2026-01-21 11:51:15] INFO: Database connected
+[2026-01-21 11:51:20] INFO: Auth success
+[2026-01-21 11:51:20] INFO: Create order request by userId=19
+[2026-01-21 11:51:20] INFO: Cart order flow for userId=19
+[2026-01-21 11:51:20] INFO: Order total ₹12400
+[2026-01-21 11:51:20] INFO: Order created orderId=14
+[2026-01-21 11:51:20] INFO: Coupon 13 used by user 19
+[2026-01-21 11:51:39] INFO: Auth success
+[2026-01-21 11:51:39] INFO: Create order request by userId=19
+[2026-01-21 11:51:39] INFO: Cart order flow for userId=19
+[2026-01-21 11:51:39] ERROR: Order failed userId=19 | Cart is empty
+[2026-01-21 11:53:39] INFO: Auth success
+[2026-01-21 11:53:39] INFO: Create order request by userId=19
+[2026-01-21 11:53:39] INFO: Direct order flow for userId=19
+[2026-01-21 11:53:39] INFO: Order total ₹400
+[2026-01-21 11:53:39] ERROR: Order failed userId=19 | You have already used this coupon
+[2026-01-21 12:50:24] INFO: Database connected
+[2026-01-21 12:51:09] WARN: Seller auth failed: No token provided
+[2026-01-21 12:51:24] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 12:51:52] WARN: Seller auth failed: No token provided
+[2026-01-21 12:52:36] WARN: Seller auth failed: No token provided
+[2026-01-21 12:55:28] INFO: Seller auth success
+[2026-01-21 12:55:28] INFO: Add product request
+[2026-01-21 12:55:31] ERROR: Add product error Duplicate entry 'bean-098' for key 'sku'
+[2026-01-21 12:56:10] INFO: Database connected
+[2026-01-21 12:56:28] INFO: Seller auth success
+[2026-01-21 12:56:28] INFO: Add product request
+[2026-01-21 12:56:30] ERROR: Add product error Duplicate entry 'bean-098' for key 'sku'
+[2026-01-21 12:57:25] WARN: Seller auth failed: No token provided
+[2026-01-21 13:01:41] INFO: Seller auth success
+[2026-01-21 13:01:41] INFO: Add product request
+[2026-01-21 13:02:28] INFO: Seller auth success
+[2026-01-21 13:02:28] INFO: Add product request
+[2026-01-21 13:05:04] INFO: Auth success
+[2026-01-21 13:05:04] INFO: Create order request by userId=9
+[2026-01-21 13:05:04] INFO: Direct order flow for userId=9
+[2026-01-21 13:05:04] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:05:30] INFO: Auth success
+[2026-01-21 13:05:30] INFO: Create order request by userId=9
+[2026-01-21 13:05:30] INFO: Direct order flow for userId=9
+[2026-01-21 13:05:30] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:06:56] INFO: Auth success
+[2026-01-21 13:06:56] INFO: Create order request by userId=9
+[2026-01-21 13:06:56] INFO: Direct order flow for userId=9
+[2026-01-21 13:06:56] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:08:00] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-21 13:08:07] INFO: Auth success
+[2026-01-21 13:08:07] INFO: Create order request by userId=7
+[2026-01-21 13:08:07] INFO: Direct order flow for userId=7
+[2026-01-21 13:08:07] INFO: Order total ₹2461
+[2026-01-21 13:08:07] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:09:08] WARN: Seller auth failed: Not a seller
+[2026-01-21 13:09:14] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 13:09:19] INFO: Seller auth success
+[2026-01-21 13:09:23] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-21 13:09:27] INFO: Auth success
+[2026-01-21 13:09:27] INFO: Create order request by userId=7
+[2026-01-21 13:09:27] INFO: Direct order flow for userId=7
+[2026-01-21 13:09:27] INFO: Order total ₹2461
+[2026-01-21 13:09:27] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:10:26] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 13:10:30] INFO: Seller auth success
+[2026-01-21 13:10:54] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-21 13:11:00] INFO: Auth success
+[2026-01-21 13:11:00] INFO: Create order request by userId=7
+[2026-01-21 13:11:00] INFO: Direct order flow for userId=7
+[2026-01-21 13:11:00] INFO: Order total ₹2461
+[2026-01-21 13:11:00] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:11:32] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 13:11:37] INFO: Seller auth success
+[2026-01-21 13:11:37] INFO: Coupon created: COFFEE90 | Type: DISCOUNT | Discount: 20
+[2026-01-21 13:11:47] INFO: Auth success
+[2026-01-21 13:11:47] INFO: Create order request by userId=9
+[2026-01-21 13:11:47] INFO: Direct order flow for userId=9
+[2026-01-21 13:11:47] ERROR: Order failed userId=9 | Address not found
+[2026-01-21 13:11:56] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-21 13:12:09] INFO: Auth success
+[2026-01-21 13:12:09] INFO: Create order request by userId=7
+[2026-01-21 13:12:09] INFO: Direct order flow for userId=7
+[2026-01-21 13:12:09] INFO: Order total ₹2461
+[2026-01-21 13:12:09] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 13:12:43] INFO: Auth success
+[2026-01-21 13:12:43] INFO: Added product 5 to cart 1 for user 7
+[2026-01-21 13:12:49] INFO: Auth success
+[2026-01-21 13:12:49] INFO: Added product 6 to cart 1 for user 7
+[2026-01-21 13:13:06] INFO: Auth success
+[2026-01-21 13:13:06] INFO: Create order request by userId=7
+[2026-01-21 13:13:06] INFO: Cart order flow for userId=7
+[2026-01-21 13:13:06] ERROR: Order failed userId=7 | Bind parameters must not contain undefined. To pass SQL NULL specify JS null
+[2026-01-21 14:10:08] INFO: Auth success
+[2026-01-21 14:10:08] INFO: Create order request by userId=7
+[2026-01-21 14:10:08] INFO: Cart order flow for userId=7
+[2026-01-21 14:10:08] INFO: Order total ₹4355
+[2026-01-21 14:10:08] ERROR: Order failed userId=7 | Coupon not applicable for this category
+[2026-01-21 14:50:07] INFO: Database connected
+[2026-01-21 14:50:17] INFO: Database connected
+[2026-01-21 14:50:25] INFO: Database connected
+[2026-01-21 14:53:06] ERROR: Cannot add or update a child row: a foreign key constraint fails (`learnig_auth`.`email_otps`, CONSTRAINT `email_otps_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE)
+[2026-01-21 14:57:00] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 15:02:54] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-21 15:03:39] INFO: Auth success
+[2026-01-21 15:03:39] WARN: Add to cart failed: Product 2 out of stock for user 11
+[2026-01-21 15:03:44] INFO: Auth success
+[2026-01-21 15:03:44] INFO: Cart created for user 11
+[2026-01-21 15:03:44] INFO: Added product 2 to cart 2 for user 11
+[2026-01-21 15:03:51] INFO: Auth success
+[2026-01-21 15:03:51] INFO: Added product 5 to cart 2 for user 11
+[2026-01-21 15:04:05] INFO: Auth success
+[2026-01-21 15:04:05] INFO: Added product 6 to cart 2 for user 11
+[2026-01-21 15:07:29] INFO: Auth success
+[2026-01-21 15:07:29] INFO: Shipping address added | userId=11
+[2026-01-21 15:08:22] INFO: Auth success
+[2026-01-21 15:08:39] INFO: Auth success
+[2026-01-21 15:08:50] INFO: Auth success
+[2026-01-21 15:09:17] INFO: Auth success
+[2026-01-21 15:10:37] INFO: Auth success
+[2026-01-21 15:10:49] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 15:10:55] INFO: Auth success
+[2026-01-21 15:11:33] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-21 15:11:38] INFO: Auth success
+[2026-01-21 15:14:04] WARN: Seller auth failed: Not a seller
+[2026-01-21 15:14:12] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 15:14:18] WARN: Seller auth failed: Not a seller
+[2026-01-21 15:14:23] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 15:14:42] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 15:15:11] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-21 15:15:21] INFO: Auth success
+[2026-01-21 15:15:59] INFO: Seller auth success
+[2026-01-21 15:15:59] INFO: Coupon created: DIWALI08 | Type: GIFT | Discount: 20
+[2026-01-21 15:16:07] INFO: Seller auth success
+[2026-01-21 15:16:07] INFO: Admin fetched all coupons
+[2026-01-21 15:16:52] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-21 15:16:59] INFO: Auth success
+[2026-01-21 15:17:25] INFO: Auth success
+[2026-01-21 15:17:25] INFO: Create order request by userId=11
+[2026-01-21 15:17:25] INFO: Cart order flow for userId=11
+[2026-01-21 15:17:25] ERROR: Order failed userId=11 | Address not found
+[2026-01-21 15:17:33] INFO: Auth success
+[2026-01-21 15:17:33] INFO: Create order request by userId=11
+[2026-01-21 15:17:33] INFO: Cart order flow for userId=11
+[2026-01-21 15:17:33] INFO: Order total ₹1530
+[2026-01-21 15:17:33] INFO: Order created orderId=2
+[2026-01-21 15:17:33] INFO: Coupon 3 used by user 11
+[2026-01-21 15:17:39] INFO: Auth success
+[2026-01-23 12:22:42] INFO: Database connected
+[2026-01-23 12:22:46] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-23 12:24:10] INFO: Seller auth success
+[2026-01-23 12:25:56] INFO: Database connected
+[2026-01-23 12:27:59] INFO: Seller auth success
+[2026-01-23 12:32:08] INFO: Seller auth success
+[2026-01-23 12:32:26] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-23 12:33:58] INFO: Auth success
+[2026-01-23 12:36:15] INFO: Auth success
+[2026-01-23 13:06:57] INFO: Database connected
+[2026-01-23 13:07:49] WARN: Seller auth failed: Not a seller
+[2026-01-23 13:07:59] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-23 13:08:09] INFO: Seller auth success
+[2026-01-23 13:08:36] INFO: Seller auth success
+[2026-01-23 13:14:38] INFO: Database connected
+[2026-01-23 13:15:31] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-23 13:15:59] INFO: Auth success
+[2026-01-23 15:09:06] INFO: Database connected
+[2026-01-23 15:09:35] INFO: Database connected
+[2026-01-23 15:12:27] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-23 15:12:51] INFO: Seller auth success
+[2026-01-23 15:14:08] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-23 15:14:46] INFO: Auth success
+[2026-01-23 15:16:45] INFO: Database connected
+[2026-01-23 15:16:49] INFO: Auth success
+[2026-01-23 15:19:03] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-23 15:20:45] INFO: Seller auth success
+[2026-01-23 15:20:57] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-23 15:21:20] INFO: Auth success
+[2026-01-23 15:22:22] INFO: Auth success
+[2026-01-23 15:22:22] INFO: Create order request by userId=19
+[2026-01-23 15:22:22] INFO: Cart order flow for userId=19
+[2026-01-23 15:22:22] ERROR: Order failed userId=19 | Cart is empty
+[2026-01-23 15:22:47] INFO: Auth success
+[2026-01-23 15:22:47] INFO: Added product 2 to cart 3 for user 19
+[2026-01-23 15:22:52] INFO: Auth success
+[2026-01-23 15:22:52] INFO: Added product 3 to cart 3 for user 19
+[2026-01-23 15:22:57] INFO: Auth success
+[2026-01-23 15:22:57] INFO: Create order request by userId=19
+[2026-01-23 15:22:57] INFO: Cart order flow for userId=19
+[2026-01-23 15:22:57] INFO: Order total ₹12000
+[2026-01-23 15:22:57] INFO: Order created orderId=18
+[2026-01-23 15:47:13] INFO: Database connected
+[2026-01-23 11:32:11] INFO: Database connected
+[2026-01-23 11:32:21] INFO: Database connected
+[2026-01-23 11:33:16] INFO: Database connected
+[2026-01-23 11:34:48] WARN: Auth failed: No token provided
+[2026-01-23 11:35:45] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-23 11:35:52] INFO: Auth success
+[2026-01-23 11:36:13] INFO: Auth success
+[2026-01-23 11:36:16] INFO: Auth success
+[2026-01-23 11:39:33] INFO: Database connected
+[2026-01-23 11:39:46] INFO: Database connected
+[2026-01-23 11:39:49] INFO: Auth success
+[2026-01-23 11:39:53] INFO: Auth success
+[2026-01-23 11:41:39] INFO: Database connected
+[2026-01-23 11:41:44] INFO: Auth success
+[2026-01-23 11:43:45] INFO: Database connected
+[2026-01-23 11:43:48] INFO: Auth success
+[2026-01-23 11:43:50] INFO: Auth success
+[2026-01-23 11:45:23] INFO: Database connected
+[2026-01-23 11:45:28] INFO: Auth success
+[2026-01-23 11:45:31] INFO: Auth success
+[2026-01-23 11:45:50] INFO: Auth success
+[2026-01-23 11:47:59] INFO: Database connected
+[2026-01-23 11:51:29] INFO: Database connected
+[2026-01-23 11:51:33] INFO: Auth success
+[2026-01-23 11:55:28] INFO: Auth success
+[2026-01-23 11:59:33] INFO: Database connected
+[2026-01-23 11:59:36] INFO: Database connected
+[2026-01-23 12:27:07] WARN: Auth failed: No token provided
+[2026-01-23 12:34:02] WARN: Auth failed: No token provided
+[2026-01-23 12:34:43] INFO: Database connected
+[2026-01-23 12:35:27] WARN: Auth failed: No token provided
+[2026-01-23 12:35:59] INFO: Auth success
+[2026-01-23 12:42:22] INFO: Database connected
+[2026-01-23 12:42:54] INFO: Database connected
+[2026-01-23 12:43:41] INFO: Auth success
+[2026-01-23 12:47:20] INFO: Auth success
+[2026-01-23 12:52:10] INFO: Database connected
+[2026-01-23 12:58:32] INFO: Database connected
+[2026-01-23 12:58:52] INFO: Auth success
+[2026-01-23 13:02:36] INFO: Database connected
+[2026-01-23 13:02:43] INFO: Database connected
+[2026-01-23 13:02:49] INFO: Auth success
+[2026-01-23 13:02:52] INFO: Auth success
+[2026-01-23 13:03:15] INFO: Database connected
+[2026-01-23 13:03:21] INFO: Auth success
+[2026-01-23 13:03:26] INFO: Auth success
+[2026-01-23 13:03:42] INFO: Auth success
+[2026-01-23 13:05:55] INFO: Auth success
+[2026-01-23 13:05:56] INFO: Auth success
+[2026-01-23 13:06:50] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-23 13:07:04] INFO: Auth success
+[2026-01-23 13:17:40] INFO: Database connected
+[2026-01-27 15:55:34] INFO: Database connected
+[2026-01-27 15:55:41] INFO: Seller auth success
+[2026-01-27 15:55:41] INFO: Coupon created: SAVE20 | Type: DISCOUNT | Discount: 20
+[2026-01-27 16:01:08] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-27 16:01:34] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-27 16:02:02] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-27 16:02:12] WARN: Seller auth failed: Not a seller
+[2026-01-27 16:02:27] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-27 16:03:22] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-27 16:03:41] INFO: Seller auth success
+[2026-01-27 16:03:41] ERROR: Error creating coupon: Duplicate entry 'SAVE20' for key 'coupon_code'
+[2026-01-27 16:03:57] INFO: Seller auth success
+[2026-01-27 16:03:57] INFO: Coupon created: SAVE38 | Type: DISCOUNT | Discount: 20
+[2026-01-27 16:04:47] INFO: Database connected
+[2026-01-27 16:05:22] INFO: Auth success
+[2026-01-27 16:05:22] INFO: Cart created for user 28
+[2026-01-27 16:05:22] INFO: Added product 8 to cart 6 for user 28
+[2026-01-27 16:06:22] INFO: Database connected
+[2026-01-27 16:06:54] INFO: Seller auth success
+[2026-01-27 16:08:14] INFO: Database connected
+[2026-01-27 16:08:18] INFO: Seller auth success
+[2026-01-27 16:08:18] INFO: Admin creating plan: Monthly Coffee AutoPay
+[2026-01-27 16:08:18] INFO: Plan created: Monthly Coffee AutoPay
+[2026-01-27 16:08:35] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-27 16:08:42] WARN: Seller auth failed: Not a seller
+[2026-01-27 16:09:18] INFO: Auth success
+[2026-01-27 16:09:18] INFO: User 26 is applying coupon: NEWYEAR2026
+[2026-01-27 16:09:18] INFO: User 26 cart amount: ₹7192
+[2026-01-27 16:09:18] INFO: Invalid or expired coupon: NEWYEAR2026
+[2026-01-27 16:09:37] INFO: Auth success
+[2026-01-27 16:09:37] INFO: User 26 is applying coupon: SAVE38
+[2026-01-27 16:09:37] INFO: User 26 cart amount: ₹7192
+[2026-01-27 16:09:37] INFO: Coupon SAVE38 applied for user 26 | Discount: ₹300.00 | Final: ₹6892
+[2026-01-27 12:21:22] ERROR: Database connection failed
+[2026-01-27 12:25:07] ERROR: Database connection failed
+[2026-01-27 12:26:30] ERROR: Database connection failed
+[2026-01-27 12:27:28] ERROR: Database connection failed
+[2026-01-27 12:29:17] ERROR: Database connection failed
+[2026-01-27 12:31:37] ERROR: Database connection failed
+[2026-01-27 12:32:21] INFO: Database connected
+[2026-01-27 12:32:42] INFO: Database connected
+[2026-01-27 12:39:28] INFO: Database connected
+[2026-01-27 01:45:31] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-27 01:45:56] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-27 01:46:35] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-27 01:49:23] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-27 01:49:39] INFO: User logged in: shwetavishwkarma33@gmail.com
+[2026-01-27 01:49:50] INFO: Auth success
+[2026-01-27 01:49:50] WARN: Add to cart failed: Product 2 not found for user 27
+[2026-01-27 01:50:03] INFO: Auth success
+[2026-01-27 01:50:03] INFO: Cart created for user 27
+[2026-01-27 01:50:03] INFO: Added product 21 to cart 3 for user 27
+[2026-01-27 02:13:22] INFO: Seller auth success
+[2026-01-27 02:13:22] INFO: Add product request
+[2026-01-27 02:13:26] INFO: Seller auth success
+[2026-01-27 02:13:26] INFO: Add product request
+[2026-01-27 02:14:56] INFO: Seller auth success
+[2026-01-27 02:14:56] INFO: Add product request
+[2026-01-27 02:16:34] INFO: User logged in: ratneshchaurasiya7809@gmail.com
+[2026-01-27 02:16:39] WARN: Seller auth failed: Not a seller
+[2026-01-27 02:16:42] WARN: Seller auth failed: Not a seller
+[2026-01-27 22:45:38] INFO: Database connected
+[2026-01-27 22:54:12] INFO: Database connected
+[2026-01-27 23:04:19] INFO: Database connected
+[2026-01-28 01:11:07] INFO: Database connected
+[2026-01-28 01:20:22] INFO: Database connected
+[2026-01-28 01:28:15] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-28 01:32:36] INFO: Auth success
+[2026-01-28 01:32:36] INFO: Shipping address added | userId=7
+[2026-01-28 01:32:50] INFO: Auth success
+[2026-01-28 01:32:50] INFO: Added product 5 to cart 1 for user 7
+[2026-01-28 01:32:57] INFO: Auth success
+[2026-01-28 01:32:57] INFO: Added product 12 to cart 1 for user 7
+[2026-01-28 01:33:03] INFO: Auth success
+[2026-01-28 01:33:03] INFO: Added product 6 to cart 1 for user 7
+[2026-01-28 01:34:11] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-28 01:34:16] INFO: Auth success
+[2026-01-28 01:34:16] INFO: Updated quantity for product 6 in cart 1 for user 7
+[2026-01-28 01:35:37] INFO: Auth success
+[2026-01-28 01:35:37] INFO: Cart created for user 7
+[2026-01-28 01:35:37] INFO: Added product 6 to cart 4 for user 7
+[2026-01-28 01:35:43] INFO: Auth success
+[2026-01-28 01:35:43] INFO: Added product 5 to cart 4 for user 7
+[2026-01-28 01:36:47] INFO: Auth success
+[2026-01-28 01:36:47] INFO: Create order request by userId=7
+[2026-01-28 01:36:47] INFO: Cart order flow for userId=7
+[2026-01-28 01:36:47] INFO: Order total ₹3396
+[2026-01-28 01:36:47] INFO: Order created orderId=3
+[2026-01-28 01:37:32] INFO: Auth success
+[2026-01-28 01:42:10] INFO: Database connected
+[2026-01-28 01:51:47] INFO: Database connected
+[2026-01-28 01:53:57] INFO: Database connected
+[2026-01-28 01:57:52] INFO: Database connected
+[2026-01-28 02:00:49] INFO: Database connected
+[2026-01-28 02:04:58] INFO: Database connected
+[2026-01-28 15:41:37] INFO: Database connected
+[2026-01-28 15:43:12] INFO: Database connected
+[2026-01-28 15:45:05] INFO: Database connected
+[2026-01-28 15:48:08] INFO: Database connected
+[2026-01-28 12:46:09] INFO: Database connected
+[2026-01-28 12:52:10] INFO: Auth success
+[2026-01-28 12:52:10] INFO: Create order request by userId=26
+[2026-01-28 12:52:10] INFO: Cart order flow for userId=26
+[2026-01-28 12:52:10] ERROR: Order failed userId=26 | Address not found
+[2026-01-28 12:52:38] INFO: Auth success
+[2026-01-28 12:52:38] INFO: Create order request by userId=26
+[2026-01-28 12:52:38] INFO: Cart order flow for userId=26
+[2026-01-28 12:52:38] INFO: Order total ₹7192
+[2026-01-28 12:52:38] INFO: Order created orderId=3
+[2026-01-28 12:55:57] INFO: Auth success
+[2026-01-28 13:11:41] INFO: Database connected
+[2026-01-28 13:16:23] INFO: Database connected
+[2026-01-28 13:32:15] INFO: Database connected
+[2026-01-28 13:33:31] INFO: Database connected
+[2026-01-28 13:34:53] INFO: Database connected
+[2026-01-28 13:39:19] INFO: Database connected
+[2026-01-28 13:43:22] INFO: Database connected
+[2026-01-28 13:52:04] INFO: Database connected
+[2026-01-28 13:57:19] INFO: Database connected
+[2026-01-28 14:53:02] INFO: Database connected
+[2026-01-28 14:55:27] INFO: Database connected
+[2026-01-28 15:20:30] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-28 15:20:52] ERROR: Unknown column 'user_id' in 'field list'
+[2026-01-28 15:22:44] ERROR: Unknown column 'user_id' in 'field list'
+[2026-01-28 15:26:20] INFO: Database connected
+[2026-01-28 15:28:29] WARN: Reset password failed: invalid email (shweta@test.com)
+[2026-01-28 15:28:56] ERROR: Unknown column 'user_id' in 'where clause'
+[2026-01-28 15:32:34] ERROR: Unknown column 'user_id' in 'where clause'
+[2026-01-28 15:41:42] INFO: Database connected
+[2026-01-28 15:41:46] ERROR: Unknown column 'user_id' in 'where clause'
+[2026-01-28 15:43:36] INFO: Database connected
+[2026-01-30 12:57:08] ERROR: Database connection failed
+[2026-01-30 12:57:37] ERROR: Database connection failed
+[2026-01-30 12:58:04] INFO: Database connected
+[2026-01-30 12:59:12] INFO: Database connected
+[2026-01-30 14:29:59] INFO: Database connected
+[2026-01-30 14:34:12] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-30 14:36:27] INFO: User logged in: omkarktale1603@gmail.com
+[2026-01-30 14:46:10] INFO: Seller auth success
+[2026-01-30 14:46:10] INFO: Add product request
+[2026-01-30 14:46:16] INFO: Product added successfully
+[2026-01-30 14:47:59] INFO: Fetching product
+[2026-01-29 12:12:57] ERROR: Database connection failed
+[2026-01-29 12:14:19] INFO: Database connected
+[2026-01-29 12:01:38] INFO: Database connected
+[2026-01-29 12:14:18] INFO: User logged in: shwetavishwkarma04@gmail.com
+[2026-01-29 12:32:21] INFO: Database connected
+[2026-02-02 11:48:04] INFO: Database connected
+[2026-02-02 12:50:57] INFO: Database connected
+[2026-02-03 13:18:41] INFO: Database connected
+[2026-02-03 13:18:54] INFO: Auth success
+[2026-02-03 13:19:02] INFO: Auth success
+[2026-02-03 14:41:54] INFO: Auth success
+[2026-02-03 14:44:55] INFO: Auth success
+[2026-02-03 14:45:27] INFO: Auth success
+[2026-02-03 14:54:34] INFO: Auth success
+[2026-02-03 14:54:43] INFO: Auth success
+[2026-02-03 14:55:08] INFO: Auth success
+[2026-02-03 15:00:21] INFO: Auth success
+[2026-02-03 15:00:28] INFO: Auth success
+[2026-02-03 15:02:39] INFO: Auth success
+[2026-02-03 15:02:46] INFO: Auth success
+[2026-02-24 12:53:58] INFO: Database connected
+[2026-02-24 12:54:08] INFO: Auth success
+[2026-02-24 12:54:15] INFO: Auth success
+[2026-02-24 14:53:47] INFO: Database connected
+[2026-02-24 14:54:17] INFO: Auth success
+[2026-02-24 14:54:28] INFO: Auth success
+[2026-02-24 14:56:24] INFO: Database connected
+[2026-02-24 14:56:28] INFO: Auth success
+[2026-02-24 14:57:14] INFO: Auth success
+[2026-02-24 14:57:22] INFO: Auth success
+[2026-02-24 15:34:49] INFO: Auth success
+[2026-02-24 15:34:58] INFO: Auth success
+[2026-02-24 15:39:02] INFO: Auth success
+[2026-02-24 15:39:14] INFO: Auth success
+[2026-02-27 15:41:04] ERROR: Database connection failed
+[2026-03-20 12:31:54] INFO: Database connected
+[2026-03-20 12:31:58] INFO: Seller auth success
+[2026-03-20 12:34:16] INFO: Database connected
+[2026-03-20 12:34:21] INFO: Seller auth success
+[2026-03-20 15:13:59] INFO: Seller auth success
+[2026-03-20 15:15:18] INFO: Seller auth success
+[2026-03-20 16:03:44] INFO: Seller auth success
+[2026-03-20 16:03:44] INFO: Coupon created: hello-09
+[2026-03-23 13:38:29] INFO: Database connected
+[2026-03-23 13:39:55] WARN: Seller auth failed: No token provided
+[2026-03-23 13:41:14] INFO: Seller auth success
+[2026-03-23 13:42:18] INFO: Database connected
+[2026-03-23 13:42:23] INFO: Seller auth success
+[2026-03-23 13:44:03] INFO: Database connected
+[2026-03-23 13:44:07] INFO: Seller auth success
+[2026-03-23 13:45:04] INFO: Database connected
+[2026-03-23 13:45:08] INFO: Seller auth success
+[2026-03-23 15:04:43] INFO: Database connected
+[2026-03-23 15:06:02] INFO: Auth success
+[2026-03-23 15:06:50] INFO: Auth success
+[2026-03-23 15:06:53] INFO: Auth success
+[2026-03-23 15:06:58] INFO: Database connected
+[2026-03-23 15:07:01] INFO: Auth success
+[2026-03-23 15:09:40] INFO: Database connected
+[2026-03-23 15:09:44] INFO: Auth success
+[2026-03-30 14:21:54] ERROR: Database connection failed
+[2026-03-30 14:23:05] WARN: Seller auth failed: No token provided
+[2026-03-30 14:25:30] INFO: Seller auth success
+[2026-03-30 14:26:42] INFO: Seller auth success

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Product</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 40px;
+    }
+    form {
+      max-width: 600px;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    input, textarea, button, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+    button {
+      background: #6b4eff;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #543be0;
+    }
+    .variant {
+      border: 1px solid #ddd;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 6px;
+      background: #fafafa;
+    }
+    .remove-btn {
+      background: #ff4e4e;
+      margin-top: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Add Coffee Product</h2>
+
+<form id="productForm" enctype="multipart/form-data">
+
+  <!-- BASIC INFO -->
+  <input type="text" name="name" placeholder="Product Name" required />
+  <input type="text" name="slug" placeholder="Slug (optional)" />
+  <textarea name="description" placeholder="Description" required></textarea>
+
+  <!-- CATEGORIES -->
+  <input type="text" name="category_level_1" placeholder="Category Level 1" required />
+  <input type="text" name="category_level_2" placeholder="Category Level 2" />
+  <input type="text" name="category_level_3" placeholder="Category Level 3" />
+
+  <!-- REVIEWS -->
+  <input type="number" name="reviews" placeholder="Reviews Count" />
+
+  <!-- ROAST -->
+  <select name="roast_level">
+    <option value="">Select Roast Level</option>
+    <option value="light">Light</option>
+    <option value="medium">Medium</option>
+    <option value="dark">Dark</option>
+  </select>
+
+  <!-- FLAGS -->
+  <label>
+    <input type="checkbox" name="best_seller" /> Best Seller
+  </label>
+
+  <label>
+    <input type="checkbox" name="is_subscribable" /> Subscribable
+  </label>
+
+  <hr />
+
+  <!-- WEIGHT VARIANTS -->
+  <h3>Weight Variants</h3>
+
+  <div id="variants"></div>
+
+  <button type="button" onclick="addVariant()">➕ Add Weight Variant</button>
+
+  <hr />
+
+  <!-- IMAGES -->
+  <label>Select Images (min 2)</label>
+  <input type="file" name="images" multiple accept="image/*" required />
+
+  <button type="submit">Add Product</button>
+</form>
+
+<script>
+const form = document.getElementById("productForm");
+const variantsDiv = document.getElementById("variants");
+
+// Add variant UI
+function addVariant() {
+  const div = document.createElement("div");
+  div.className = "variant";
+
+  div.innerHTML = `
+    <input type="number" step="0.001" placeholder="Weight (kg) e.g. 0.25" class="weight" required />
+    <input type="number" placeholder="Price" class="price" required />
+    <input type="number" placeholder="Discount Price (optional)" class="discount_price" />
+    <input type="number" placeholder="Quantity / Stock" class="quantity" required />
+    <input type="text" placeholder="SKU (optional)" class="sku" />
+    <button type="button" class="remove-btn" onclick="this.parentElement.remove()">Remove</button>
+  `;
+
+  variantsDiv.appendChild(div);
+}
+
+// Default one variant
+addVariant();
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const images = form.querySelector('input[name="images"]').files;
+  if (images.length < 2) {
+    alert("Please select at least 2 images");
+    return;
+  }
+
+  // Collect variants
+  const variants = [];
+  document.querySelectorAll(".variant").forEach(v => {
+    variants.push({
+      weight_kg: Number(v.querySelector(".weight").value),
+      price: Number(v.querySelector(".price").value),
+      discount_price: v.querySelector(".discount_price").value
+        ? Number(v.querySelector(".discount_price").value)
+        : null,
+      quantity: Number(v.querySelector(".quantity").value),
+      sku: v.querySelector(".sku").value || null,
+    });
+  });
+
+  if (!variants.length) {
+    alert("At least one weight variant is required");
+    return;
+  }
+
+  const productData = {
+    name: form.name.value,
+    slug:
+      form.slug.value ||
+      form.name.value.toLowerCase().replace(/\s+/g, "-").replace(/[^\w-]+/g, ""),
+    description: form.description.value,
+    category_level_1: form.category_level_1.value,
+    category_level_2: form.category_level_2.value,
+    category_level_3: form.category_level_3.value,
+    reviews: form.reviews.value ? Number(form.reviews.value) : 0,
+    roast_level: form.roast_level.value || null,
+    best_seller: form.best_seller.checked,
+    is_subscribable: form.is_subscribable.checked,
+    weights: variants // ✅ MAIN CHANGE
+  };
+
+  const dataToSend = new FormData();
+  dataToSend.append("productData", JSON.stringify(productData));
+
+  for (let i = 0; i < images.length; i++) {
+    dataToSend.append("images", images[i]);
+  }
+
+  try {
+    const res = await fetch("http://localhost:5000/api/products/add-product", {
+      method: "POST",
+      body: dataToSend,
+      credentials: "include"
+    });
+
+    const data = await res.json();
+
+    if (!res.ok) {
+      alert(data.message || "Server error");
+      return;
+    }
+
+    alert("Product added successfully!");
+    form.reset();
+    variantsDiv.innerHTML = "";
+    addVariant();
+
+  } catch (err) {
+    console.error(err);
+    alert("Network error");
+  }
+});
+</script>
+
+</body>
+</html>
